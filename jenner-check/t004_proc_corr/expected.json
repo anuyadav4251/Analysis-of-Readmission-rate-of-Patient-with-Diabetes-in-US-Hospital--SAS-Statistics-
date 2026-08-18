@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T01:56:40+00:00",
+  "_captured_run_id": "r_8f98c4f8c4c64c40b940ee1470c00a38",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MyProject (100 rows, 11 columns).",
+    "NOTE: PROC CORR data=MyProject"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

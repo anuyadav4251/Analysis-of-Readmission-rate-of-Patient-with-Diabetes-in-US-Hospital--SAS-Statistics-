@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_logistic",
+  "source_file": "FinalCode.sas",
+  "source_blob_sha": "908573862fe7ee0c4626c52f33078cb567ff5edc",
+  "source_commit": "7565108308c6f7d7c17313724cdc4cb887b55ae6",
+  "notes": "Lines 757-770 of FinalCode.sas: the author's final two PROC LOGISTIC models (readmitted on dischargedispositionid, numberoutpatient/numberinpatient, nummedications, and the author's own recoded age10/diag10/A1Cresult10 -- the predictors that survived the author's own VIF backward-elimination chain at lines 580-720; the second call adds descending + /rsquare for a Hosmer-Lemeshow-style GOF read). Loads a 150-row sample built from the repo's own Diabetics Patient Readmission Data.csv (public UCI diabetes-readmission dataset) with age10/diag10/A1Cresult10 pre-computed using the author's own recode rules. One mechanical fix: the author's source file truncates after the second PROC LOGISTIC's model statement with no closing RUN; (confirmed against the raw file -- it trails into blank lines to EOF), so a RUN; was added to close the step. Model statements themselves are unmodified."
+}

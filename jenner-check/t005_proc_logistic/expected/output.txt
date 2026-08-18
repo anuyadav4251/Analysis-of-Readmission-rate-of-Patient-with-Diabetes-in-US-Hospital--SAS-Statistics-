@@ -1,0 +1,140 @@
+                                    diabetic Predictors-Logistic Linearity of Logit
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.MYPROJECT  
+Response Variable          readmitted      
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+             Response Profile             
+  Probability modeled is readmitted='NO'  
+
+Ordered Value  readmitted  Total Frequency
+-------------  ----------  ---------------
+            1  NO                       40
+            2  YES                      60
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         104.191
+-2 Log L     88.191
+SC          125.032
+
+                              Analysis of Maximum Likelihood Estimates                              
+
+Parameter                     DF               Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------------------  --------  ---------------------  --------------  ---------------  ----------
+Intercept                      1   266849593563659.6875               .           0.0000      1.0000
+dischargedispositionid         1                 0.1256          0.0288          19.0502      <.0001
+numberoutpatient               1                -0.2712          0.7164           0.1433      0.7051
+numberinpatient                1                -0.3436          0.3708           0.8589      0.3540
+nummedications                 1                -0.0432          0.0355           1.4814      0.2236
+age10                          1                -0.4311          0.4097           1.1073      0.2927
+diag10                         1  -266849593563659.6875               .           0.0000      1.0000
+A1Cresult10                    1                -0.2215          0.0000           0.0000      1.0000
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+dischargedispositionid           1.134         1.072         1.200
+numberoutpatient                 0.762         0.187         3.105
+numberinpatient                  0.709         0.343         1.467
+nummedications                   0.958         0.893         1.027
+age10                            0.650         0.291         1.450
+diag10                          <0.001             .             .
+A1Cresult10                      0.801         0.801         0.801
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      84.0  Somers' D     0.680
+Percent Discordant      16.0  Gamma         0.680
+Percent Tied             0.0  Tau-a         0.329
+Pairs                   2400  c             0.840
+
+                                    diabetic Predictors-Logistic Linearity of Logit
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.MYPROJECT  
+Response Variable          readmitted      
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+             Response Profile             
+ Probability modeled is readmitted='YES'  
+
+Ordered Value  readmitted  Total Frequency
+-------------  ----------  ---------------
+            1  NO                       40
+            2  YES                      60
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         998.804
+-2 Log L    984.804
+SC         1017.040
+
+                                            Analysis of Maximum Likelihood Estimates                                            
+
+Parameter                     DF                    Estimate  Standard Error                         Wald Chi-Square  Pr > ChiSq
+----------------------  --------  --------------------------  --------------  --------------------------------------  ----------
+Intercept                      1   13921589945731905536.0000        707.1072  387620855337503545667016613429248.0000      <.0001
+dischargedispositionid         1                     45.3908          0.0351                            1673363.3070      <.0001
+numberinpatient                1             3587285076.0396        987.6814                     13191616460224.8477      <.0001
+nummedications                 1                    108.0932          0.0665                            2641383.0854      <.0001
+age10                          1                   1133.2735          0.6508                            3032508.0380      <.0001
+diag10                         1  -13921589945731909632.0000        707.1072  387620855337503689782204689285120.0000      <.0001
+A1Cresult10                    1                    716.2418          0.2967                            5825613.7863      <.0001
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+dischargedispositionid        >999.999      >999.999      >999.999
+numberinpatient                      .             .             .
+nummedications                >999.999      >999.999      >999.999
+age10                                .             .             .
+diag10                          <0.001        <0.001        <0.001
+A1Cresult10                          .             .             .
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      39.0  Somers' D     0.163
+Percent Discordant      22.7  Gamma         0.265
+Percent Tied            38.3  Tau-a         0.079
+Pairs                   2400  c             0.582
+

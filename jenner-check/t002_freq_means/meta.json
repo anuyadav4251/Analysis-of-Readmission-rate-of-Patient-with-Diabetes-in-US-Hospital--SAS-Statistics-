@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_means",
+  "source_file": "FinalCode.sas",
+  "source_blob_sha": "908573862fe7ee0c4626c52f33078cb567ff5edc",
+  "source_commit": "7565108308c6f7d7c17313724cdc4cb887b55ae6",
+  "notes": "Lines 245-269 of FinalCode.sas: the author's descriptive-analysis block (PROC MEANS, PROC UNIVARIATE, a second PROC MEANS with maxdec/n/nmiss/mean/stderr/median/min/max, PROC FREQ over the 9 categorical columns). Loads a 150-row pre-cleaned slice (same column shape MyProject has at this point in the author's script, post drop/recode) built from the repo's own Diabetics Patient Readmission Data.csv (public UCI diabetes-readmission dataset). PROC/DATA logic unmodified from the author's script."
+}

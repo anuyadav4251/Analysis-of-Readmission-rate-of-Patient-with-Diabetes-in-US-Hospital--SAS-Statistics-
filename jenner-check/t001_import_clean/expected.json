@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T01:51:56+00:00",
+  "_captured_run_id": "r_ab2f087731354d34bae33f643b1ac29d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (150 lines)",
+    "NOTE: Wrote MyProject (100 rows, 50 columns).",
+    "NOTE: PROC CONTENTS completed: 100 observations, 50 variables",
+    "NOTE: PROC PRINT completed: 20 observations printed, 25 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

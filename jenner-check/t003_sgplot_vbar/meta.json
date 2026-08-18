@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sgplot_vbar",
+  "source_file": "FinalCode.sas",
+  "source_blob_sha": "908573862fe7ee0c4626c52f33078cb567ff5edc",
+  "source_commit": "7565108308c6f7d7c17313724cdc4cb887b55ae6",
+  "notes": "Lines 278-343 of FinalCode.sas: the author's 6-chart PROC SGPLOT visualization block (readmission distribution by gender, race, age group, time-in-hospital, diabetesMed, and readmitted itself -- all stacked VBAR with group=readmitted). Loads the same 150-row pre-cleaned slice used in t002, built from the repo's own Diabetics Patient Readmission Data.csv (public UCI diabetes-readmission dataset). All 6 VBAR statements copied verbatim; produced 6 SVG/PNG chart pairs on the captured run."
+}

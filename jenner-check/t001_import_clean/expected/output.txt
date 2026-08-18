@@ -1,0 +1,108 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: MyProject
+Observations:  100
+Variables:     50
+
+Variables (in alphabetical order):
+
+  #  Variable                 Type    Len  Format  Label
+---  -----------------------  ----  -----  ------  -----
+  1  A1Cresult                Char      8          
+  2  acarbose                 Char      9          
+  3  acetohexamide            Char    100          
+  4  admissionsourceid         Num      8          
+  5  admissiontypeid           Num      8          
+  6  age                      Char     10          
+  7  change                   Char     10          
+  8  chlorpropamide           Char      9          
+  9  citoglipton              Char      9          
+ 10  diabetesMed              Char     14          
+ 11  diag1                    Char     20          
+ 12  diag2                    Char     10          
+ 13  diag3                    Char     10          
+ 14  dischargedispositionid    Num      8          
+ 15  encounterid               Num      8          
+ 16  examide                  Char      9          
+ 17  gender                   Char     14          
+ 18  glimepiride              Char      9          
+ 19  glimepiridepioglitazone  Char      9          
+ 20  glipizide                Char      9          
+ 21  glipizidemetformin       Char      9          
+ 22  glyburide                Char      9          
+ 23  glyburidemetformin       Char      9          
+ 24  insulin                  Char     14          
+ 25  maxgluserum              Char      8          
+ 26  medicalspecialty         Char    100          
+ 27  metformin                Char      9          
+ 28  metforminpioglitazone    Char      9          
+ 29  metforminrosiglitazone   Char      9          
+ 30  miglitol                 Char      9          
+ 31  nateglinide              Char      9          
+ 32  numberemergency           Num      8          
+ 33  numberinpatient           Num      8          
+ 34  numberofdiagnoses         Num      8          
+ 35  numberoutpatient          Num      8          
+ 36  numlabprocedures          Num      8          
+ 37  nummedications            Num      8          
+ 38  numprocedures             Num      8          
+ 39  patientnbr                Num      8          
+ 40  payercode                Char      9          
+ 41  pioglitazone             Char      9          
+ 42  race                     Char     19          
+ 43  readmitted               Char     20          
+ 44  repaglinide              Char      9          
+ 45  rosiglitazone            Char      9          
+ 46  timeinhospital            Num      8          
+ 47  tolazamide               Char      9          
+ 48  tolbutamide              Char      9          
+ 49  troglitazone             Char    100          
+ 50  weight                   Char      8          
+
+-------------------------------------------------------------------------------
+
+age       count(CASE WHEN btrim(myproject.age) = Utf8("") THEN NULL ELSE myproject.age END)
+--------  ---------------------------------------------------------------------------------
+[0-10)                                                                                    5
+[10-20)                                                                                   7
+[20-30)                                                                                   6
+[30-40)                                                                                   9
+[40-50)                                                                                  15
+[50-60)                                                                                  19
+[60-70)                                                                                  17
+[70-80)                                                                                  12
+[80-90)                                                                                   7
+[90-100)                                                                                  3
+age    agegroups
+-----  ---------
+Adult         49
+Old           39
+Young         12
+
+  Obs         medicalspecialty    age  change  diabetesMed              diag1  gender  insulin             race  readmitted  patientnbr  admissiontypeid  dischargedispositionid  admissionsourceid  timeinhospital  numlabprocedures  numprocedures  nummedications  numberoutpatient  numberemergency  numberinpatient  diag2  diag3  numberofdiagnoses  maxgluserum  A1Cresult
+-----  -----------------------  -----  ------  -----------  -----------------  ------  -------  ---------------  ----------  ----------  ---------------  ----------------------  -----------------  --------------  ----------------  -------------  --------------  ----------------  ---------------  ---------------  -----  -----  -----------------  -----------  ---------
+    1  Cardiology               Old    No      Yes          diabeticsmellitus  Male    Steady   Caucasian        YES           99378891                1                       1                  7               1                37              0              13                 0                0                0  786    401                    6  None         None
+    2  InternalMedicine         Adult  No      No           diabeticsmellitus  Male    No       Caucasian        YES          108387207                6                       1                  1               6                64              1              11                 0                0                0  707    403                    6  None         None
+    3  Family/GeneralPractice   Old    Ch      Yes          diabeticsmellitus  Male    No       Caucasian        YES           78770403                1                       1                  7               2                55              0              12                 0                0                0  427    E932                   8  None         None
+    4  InternalMedicine         Adult  No      Yes          diabeticsmellitus  Female  Steady   Caucasian        YES             352377                6                      25                  1               4                55              0              18                 0                0                0  707    357                    9  None         >8
+    5  Pediatrics-CriticalCare  Young  No      Yes          diabeticsmellitus  Male    Steady   AfricanAmerican  YES            1601532                6                      25                  7               2                65              0               5                 0                0                0  276    ?                      2  None         >8
+    6  NO DATA                  Adult  Ch      Yes          diabeticsmellitus  Male    Steady   ?                YES           64603215                2                       6                  2              11                27              6              23                 0                0                0  785    585                    9  None         None
+    7  Nephrology               Adult  No      Yes          diabeticsmellitus  Male    Steady   AfricanAmerican  YES            3538080                6                      25                  7               2                59              1              15                 0                0                1  584    403                    8  None         None
+    8  NO DATA                  Adult  No      Yes          diabeticsmellitus  Female  No       Hispanic         YES           56993832                6                       1                  7               2                66              0               3                 0                0                0  401    272                    3  Norm         >7
+    9  InternalMedicine         Old    No      No           diabeticsmellitus  Female  No       AfricanAmerican  YES              48573                1                       1                  7               2                34              0               7                 0                0                2  440    682                    9  None         None
+   10  NO DATA                  Adult  Ch      Yes          diabeticsmellitus  Female  Down     Caucasian        YES           48203766                1                       1                  7              11                83              2              32                 0                1                0  276    518                    9  None         None
+   11  InternalMedicine         Old    No      No           diabeticsmellitus  Female  No       Caucasian        YES             362610                1                       1                  7               1                49              0               4                 0                0                2  428    V42                    8  None         None
+   12  InternalMedicine         Young  No      Yes          diabeticsmellitus  Female  Steady   Other            YES            1463301                1                       1                  7               3                63              0              11                 0                0                0  276    787                    6  None         None
+   13  InternalMedicine         Old    No      Yes          diabeticsmellitus  Female  Steady   AfricanAmerican  YES            1792377                1                       3                  7               2                67              0               3                 0                0                0  295    401                    7  None         None
+   14  Family/GeneralPractice   Adult  No      Yes          diabeticsmellitus  Male    Steady   Caucasian        YES           81116478                6                       1                 17               3                72              0              12                 0                0                0  276    491                    8  None         None
+   15  Family/GeneralPractice   Old    No      Yes          diabeticsmellitus  Female  No       Caucasian        YES            2749761                1                       1                  7               5                41              2              15                 0                0                0  805    337                    8  None         >7
+   16  NO DATA                  Adult  No      Yes          diabeticsmellitus  Female  Steady   AfricanAmerican  YES           83120553                2                       1                  2               2                57              2              17                 0                0                2  V42    244                    4  None         None
+   17  Family/GeneralPractice   Adult  Ch      Yes          diabeticsmellitus  Male    Steady   Caucasian        YES            1719279                3                       1                  1               8                57              3              23                 0                0                7  730    428                    9  None         >7
+   18  Family/GeneralPractice   Old    Ch      Yes          diabeticsmellitus  Female  Down     Caucasian        YES            1189611                1                       6                  7               6                63              0              18                 0                0                0  403    272                    7  None         >8
+   19  InternalMedicine         Adult  No      Yes          diabeticsmellitus  Female  No       Caucasian        YES            2545560                2                       1                  7               1                56              0               8                 0                0                0  276    401                    3  None         None
+   20  Surgery-General          Old    Ch      Yes          diabeticsmellitus  Male    No       Caucasian        YES            3291156                2                       1                  1               2                31              0               7                 0                0                0  440    681                    5  None         None
+
+... 80 more observations (showing 20 of 100)
+

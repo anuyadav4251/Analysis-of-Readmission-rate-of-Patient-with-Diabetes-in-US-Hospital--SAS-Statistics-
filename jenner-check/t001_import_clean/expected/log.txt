@@ -1,0 +1,126 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA MyProject
+
+NOTE: Processing inline DATALINES (150 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote MyProject (100 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=MyProject
+
+NOTE: PROC CONTENTS completed: 100 observations, 50 variables
+NOTE: DATA MyProject
+
+
+NOTE: Read 100 rows from MyProject.
+NOTE: Wrote MyProject (100 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table weight created.
+NOTE: PROC SQL statement used.
+NOTE: DATA MyProject
+
+
+NOTE: Read 100 rows from MyProject.
+NOTE: Wrote MyProject (100 rows, 49 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table payercode created.
+NOTE: PROC SQL statement used.
+NOTE: DATA MyProject
+
+
+NOTE: Read 100 rows from MyProject.
+NOTE: Wrote MyProject (100 rows, 48 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table medicalspecialty created.
+NOTE: PROC SQL statement used.
+NOTE: DATA MyProject
+
+
+NOTE: Read 100 rows from MyProject.
+NOTE: Wrote MyProject (100 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA MyProject
+
+
+NOTE: Read 100 rows from MyProject.
+NOTE: Wrote MyProject (100 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: 0 row(s) deleted from MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 100 row(s) updated in MyProject.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=MyProject
+
+NOTE: PROC PRINT completed: 20 observations printed, 25 variables
