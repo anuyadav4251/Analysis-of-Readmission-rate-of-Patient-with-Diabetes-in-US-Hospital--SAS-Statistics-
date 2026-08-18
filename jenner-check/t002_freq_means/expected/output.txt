@@ -1,0 +1,438 @@
+                                                  The MEANS Procedure
+
+ Variable                  N           Mean        Std Dev        Minimum        Maximum
+ ---------------------------------------------------------------------------------------
+ timeinhospital          100      4.6700000      3.1560588      1.0000000     13.0000000
+ nummedications          100     14.1700000      7.7707753      1.0000000     32.0000000
+ numlabprocedures        100     48.5300000     17.5104327      1.0000000     96.0000000
+ numberoutpatient        100      0.1000000      0.3892495      0.0000000      2.0000000
+ numberinpatient         100      0.5500000      1.4932508      0.0000000     10.0000000
+ numberofdiagnoses       100      6.5400000      2.6301285      1.0000000      9.0000000
+ ---------------------------------------------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  timeinhospital
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                        4.670000    Sum Observations          467.000000
+Std Deviation               3.156059    Variance                    9.960707
+Skewness                    0.692085    Kurtosis                   -0.567777
+Uncorrected SS           3167.000000    Corrected SS              986.110000
+Coeff Variation            67.581559    Std Error Mean              0.315606
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      4.670000  Std Deviation   3.156059
+Median    4.000000  Variance        9.960707
+Mode      2.000000  Range          12.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.000000
+1%           1.000000
+5%           1.000000
+10%          1.000000
+25% Q1       2.000000
+50% Median   4.000000
+75% Q3       7.000000
+90%          9.000000
+95%         11.000000
+99%         12.500000
+100% Max    13.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+1.000000         1  11.000000        21
+1.000000        11  11.000000        33
+1.000000        19  11.000000        71
+1.000000        30  12.000000        27
+1.000000        44  13.000000        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.79694    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  nummedications
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                       14.170000    Sum Observations         1417.000000
+Std Deviation               7.770775    Variance                   60.384949
+Skewness                    0.319682    Kurtosis                   -0.610917
+Uncorrected SS          26057.000000    Corrected SS             5978.110000
+Coeff Variation            54.839628    Std Error Mean              0.777078
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      14.170000  Std Deviation   7.770775
+Median    14.000000  Variance       60.384949
+Mode      11.000000  Range          31.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 7.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.000000
+1%           1.000000
+5%           3.000000
+10%          4.000000
+25% Q1       8.000000
+50% Median  14.000000
+75% Q3      19.000000
+90%         25.000000
+95%         28.000000
+99%         32.000000
+100% Max    32.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+1.000000        61  28.000000        46
+1.000000        90  28.000000        51
+2.000000        92  32.000000        10
+3.000000         8  32.000000        27
+3.000000        13  32.000000        55
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.23499    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  numlabprocedures
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                       48.530000    Sum Observations         4853.000000
+Std Deviation              17.510433    Variance                  306.615253
+Skewness                   -0.067127    Kurtosis                    0.830830
+Uncorrected SS         265871.000000    Corrected SS            30354.910000
+Coeff Variation            36.081666    Std Error Mean              1.751043
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      48.530000  Std Deviation   17.510433
+Median    49.000000  Variance       306.615253
+Mode      34.000000  Range           95.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.000000
+1%           1.000000
+5%          23.500000
+10%         26.500000
+25% Q1      36.500000
+50% Median  49.000000
+75% Q3      60.500000
+90%         67.500000
+95%         74.000000
+99%         95.000000
+100% Max    96.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 1.000000        42  75.000000        46
+ 1.000000        83  83.000000        10
+ 2.000000        31  88.000000        71
+22.000000        58  94.000000        45
+23.000000        56  96.000000        69
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  27.71491    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  numberoutpatient
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                        0.100000    Sum Observations           10.000000
+Std Deviation               0.389249    Variance                    0.151515
+Skewness                    4.089503    Kurtosis                   16.415434
+Uncorrected SS             16.000000    Corrected SS               15.000000
+Coeff Variation           389.249472    Std Error Mean              0.038925
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.100000  Std Deviation  0.389249
+Median    0.000000  Variance       0.151515
+Mode      0.000000  Range          2.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         0.000000
+95%         1.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        56
+0.000000         2  1.000000        75
+0.000000         3  2.000000        30
+0.000000         4  2.000000        31
+0.000000         5  2.000000        58
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.569047    Pr > |t|    0.0117
+                                    Sign           M       3.5    Pr >= |M|   0.0156
+                                    Signed Rank    S        14    Pr >= |S|   0.0156
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  numberinpatient
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                        0.550000    Sum Observations           55.000000
+Std Deviation               1.493251    Variance                    2.229798
+Skewness                    4.358948    Kurtosis                   21.763007
+Uncorrected SS            251.000000    Corrected SS              220.750000
+Coeff Variation           271.500147    Std Error Mean              0.149325
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      0.550000  Std Deviation   1.493251
+Median    0.000000  Variance        2.229798
+Mode      0.000000  Range          10.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       0.000000
+1%           0.000000
+5%           0.000000
+10%          0.000000
+25% Q1       0.000000
+50% Median   0.000000
+75% Q3       0.000000
+90%          2.000000
+95%          2.000000
+99%          8.500000
+100% Max    10.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+0.000000         1   2.000000        55
+0.000000         2   3.000000        49
+0.000000         3   7.000000        17
+0.000000         4   7.000000        60
+0.000000         5  10.000000        56
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.683239    Pr > |t|    0.0004
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  numberofdiagnoses
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                        6.540000    Sum Observations          654.000000
+Std Deviation               2.630128    Variance                    6.917576
+Skewness                   -0.715609    Kurtosis                   -0.788499
+Uncorrected SS           4962.000000    Corrected SS              684.840000
+Coeff Variation            40.216032    Std Error Mean              0.263013
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.540000  Std Deviation  2.630128
+Median    7.000000  Variance       6.917576
+Mode      9.000000  Range          8.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.500000
+10%         2.000000
+25% Q1      5.000000
+50% Median  7.000000
+75% Q3      9.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000        22  9.000000        72
+1.000000        61  9.000000        73
+1.000000        67  9.000000        74
+1.000000        84  9.000000        85
+1.000000        92  9.000000        86
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.86571    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                 Descriptive statistics
+
+                                                  The MEANS Procedure
+
+ Variable                  N   N Miss        Mean   Std Error      Median     Minimum     Maximum
+ ------------------------------------------------------------------------------------------------
+ timeinhospital          100        0        4.67        0.32        4.00        1.00       13.00
+ nummedications          100        0       14.17        0.78       14.00        1.00       32.00
+ numlabprocedures        100        0       48.53        1.75       49.00        1.00       96.00
+ numberoutpatient        100        0        0.10        0.04        0.00        0.00        2.00
+ numberinpatient         100        0        0.55        0.15        0.00        0.00       10.00
+ numberofdiagnoses       100        0        6.54        0.26        7.00        1.00        9.00
+ ------------------------------------------------------------------------------------------------
+
+                                                 Descriptive statistics
+
+                                                   The FREQ Procedure
+
+                                                      Cumulative    Cumulative
+medicalspecialty            Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------
+Cardiology                          2      2.00            2         2.00
+Family/GeneralPractice             11     11.00           13        13.00
+InternalMedicine                   23     23.00           36        36.00
+NO DATA                            40     40.00           76        76.00
+Nephrology                          8      8.00           84        84.00
+Pediatrics                          2      2.00           86        86.00
+Pediatrics-CriticalCare             2      2.00           88        88.00
+Pediatrics-Endocrinology            5      5.00           93        93.00
+Surgery-General                     7      7.00          100       100.00
+
+                                   Cumulative    Cumulative
+age      Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+Adult           49     49.00           49        49.00
+Old             39     39.00           88        88.00
+Young           12     12.00          100       100.00
+
+                                    Cumulative    Cumulative
+change    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Ch               38     38.00           38        38.00
+No               62     62.00          100       100.00
+
+                                         Cumulative    Cumulative
+diabetesMed    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+No                    22     22.00           22        22.00
+Yes                   78     78.00          100       100.00
+
+                                               Cumulative    Cumulative
+diag1                Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+diabeticsmellitus          100    100.00          100       100.00
+
+                                    Cumulative    Cumulative
+gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female           60     60.00           60        60.00
+Male             40     40.00          100       100.00
+
+                                     Cumulative    Cumulative
+insulin    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Down              15     15.00           15        15.00
+No                34     34.00           49        49.00
+Steady            44     44.00           93        93.00
+Up                 7      7.00          100       100.00
+
+                                             Cumulative    Cumulative
+race               Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+AfricanAmerican           29     29.00           29        29.00
+Caucasian                 60     60.00           89        89.00
+Hispanic                   3      3.00           92        92.00
+NoData                     3      3.00           95        95.00
+Other                      5      5.00          100       100.00
+
+                                        Cumulative    Cumulative
+readmitted    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+NO                   40     40.00           40        40.00
+YES                  60     60.00          100       100.00

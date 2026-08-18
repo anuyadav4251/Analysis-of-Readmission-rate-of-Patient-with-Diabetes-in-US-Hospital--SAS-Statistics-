@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA MyProject
+
+NOTE: Processing inline DATALINES (150 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote MyProject (100 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Distribution of Diabetics patient by Gender .
+NOTE: PROC SGPLOT data=MyProject
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to Distribution of Diabetics patient by RACE.
+NOTE: PROC SGPLOT data=MyProject
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: Option TITLE changed to Distribution of Diabetics patient by Age.
+NOTE: PROC SGPLOT data=MyProject
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: Option TITLE changed to Distribution of Number of Days Patient Spent in Hospital.
+NOTE: PROC SGPLOT data=MyProject
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+NOTE: Option TITLE changed to Distribution of Diabetes Med in Hospital.
+NOTE: PROC SGPLOT data=MyProject
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot4.svg
+NOTE: Option TITLE changed to Distribution of Readmitted in Hospital.
+NOTE: PROC SGPLOT data=MyProject
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot5.svg

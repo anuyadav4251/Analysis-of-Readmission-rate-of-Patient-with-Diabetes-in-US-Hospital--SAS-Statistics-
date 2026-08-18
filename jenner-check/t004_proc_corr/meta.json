@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_corr",
+  "source_file": "FinalCode.sas",
+  "source_blob_sha": "908573862fe7ee0c4626c52f33078cb567ff5edc",
+  "source_commit": "7565108308c6f7d7c17313724cdc4cb887b55ae6",
+  "notes": "Lines 351-359 of FinalCode.sas: the author's PROC CORR correlation check over 11 numeric predictors (patientnbr, admission/discharge/source ids, timeinhospital, outpatient/emergency/inpatient visit counts, numprocedures, nummedications, numberofdiagnoses). Loads a 150-row sample of just those columns from the repo's own Diabetics Patient Readmission Data.csv (public UCI diabetes-readmission dataset). VAR list and title copied verbatim. The author's next statement (PROC REG model readmitted=timeinhospital) was left out of this bundle because readmitted is still character at that point in the author's own script -- not recoded to numeric until line 436 onward -- so it isn't a runnable construct in isolation; t005 uses the author's later, correctly-numeric logistic model instead."
+}

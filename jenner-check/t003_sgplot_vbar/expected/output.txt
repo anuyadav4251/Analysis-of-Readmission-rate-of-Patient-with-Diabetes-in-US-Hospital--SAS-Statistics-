@@ -1,0 +1,12 @@
+                                      Distribution of Diabetics patient by Gender 
+
+                                       Distribution of Diabetics patient by RACE
+
+                                        Distribution of Diabetics patient by Age
+
+                                Distribution of Number of Days Patient Spent in Hospital
+
+                                        Distribution of Diabetes Med in Hospital
+
+                                         Distribution of Readmitted in Hospital
+

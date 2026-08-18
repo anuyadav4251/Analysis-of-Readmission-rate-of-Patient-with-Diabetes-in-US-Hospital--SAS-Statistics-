@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T01:55:00+00:00",
+  "_captured_run_id": "r_550e163c00724f599590957311235d32",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MyProject (100 rows, 15 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot5.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

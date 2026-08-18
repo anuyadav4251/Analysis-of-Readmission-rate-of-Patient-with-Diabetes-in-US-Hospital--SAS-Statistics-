@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T01:58:20+00:00",
+  "_captured_run_id": "r_2503529872044d13bfba5a5e7c9b02f9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MyProject (100 rows, 8 columns).",
+    "NOTE: PROC LOGISTIC data=MyProject",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
